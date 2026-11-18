@@ -1,0 +1,18 @@
+{
+  "MintRadarRegistry": {
+    "address": "0xc84A9Fd9A830C404337b7a328a11510b71F53Aa6",
+    "tx": "0x9b017b319e3ce0f8ef89708df88ad4846cdadde29128adeb44afcbc1c1957f5e",
+    "block": 134348792,
+    "gasUsed": "1527366",
+    "sourcify": "exact_match (creation+runtime)"
+  },
+  "MintRadarPass": {
+    "address": "0x6022b03b8458CDec8537165CC481B78dBFa4c174",
+    "tx": "0x2e571513bf1a9fac9c4e81313ec1fd989939d2d2e565c049131c050639e59df8",
+    "block": 134348805,
+    "gasUsed": "2187451",
+    "sourcify": "exact_match (creation+runtime)",
+    "etherscanForwardingId": "zvqijpdkifbp4ewb1zdtbubsydi2kymqlwpm1mlyssivqv3bbr"
+  },
+  "verifiedAt": "2026-11-19 ~00:58 WIB"
+}
