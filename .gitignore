@@ -1,3 +1,24 @@
 out/
 cache/
 broadcast/
+# Skrip/log lokal di luar proyek MintRadar — dipakai alur lain, jangan ikut commit
+actions.json
+check-live.js
+check-wallet.js
+driver-verify.py
+driver.py
+estimate-submit.js
+execute-log.jsonl
+gen-actions.js
+gen-verify-actions.js
+list-minecard-approve-then-list.py
+list-minecard.py
+reveal-minecard.py
+seed-list.json
+verify-actions.json
+verify-after.js
+verify-bagent.py
+verify-log.jsonl
+
+gh-login-driver.py
+gh-login.log
